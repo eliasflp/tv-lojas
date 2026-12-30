@@ -1,0 +1,11 @@
+{
+ "nome": "Panificadora Maná",
+ "videos": [
+  {
+   "src": "videos/mana-filme.mp4",
+   "versao": "1",
+   "som": false
+  }
+ ],
+ "recado": ""
+}
